@@ -22,3 +22,13 @@ The site is static HTML and needs no build step.
 - The Human Hour — creative services
 
 Update availability only when each product or service is genuinely ready.
+
+
+## Venture pages
+- [Open Archive](open-archive/) — editorial publishing concepts
+- [Soft Signal](soft-signal/) — browser-based ambient sound experiment and planned audio library
+- [Second Form](second-form/) — print and material concepts
+- [Small Systems](small-systems/) — Project Remains local-storage prototype
+- [The Human Hour](human-hour/) — proposed creative services and fictional portfolio brief
+
+The Soft Signal mixer synthesizes audio in the browser and does not represent field recordings. Project Remains stores entries only in the visitor's local browser. No checkout, payment processing, bookings, or user accounts are implemented.
